@@ -1,0 +1,1 @@
+# teradata-c7t
